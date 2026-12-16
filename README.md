@@ -39,7 +39,7 @@
 
 ## Working Journal
 
-[`AI_WORKING_JOURNAL.md`](AI_WORKING_JOURNAL.md) was generated with [`scripts/generate_ai_journal.py`](scripts/generate_ai_journal.py). To regenerate it, run this from the repository root:
+[`AI_WORKING_JOURNAL.md`](AI_WORKING_JOURNAL.md) was generated with [`scripts/generate_ai_journal.py`](scripts/generate_ai_journal.py). To regenerate it, run this from the device holding the conversation transcripts that we want to analyse:
 
 ```sh
 python3 scripts/generate_ai_journal.py all
