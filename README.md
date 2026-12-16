@@ -39,15 +39,15 @@
 
 ## Working Journal
 
-[`AI_WORKING_JOURNAL.md`](AI_WORKING_JOURNAL.md) was generated with [`scripts/generate_ai_journal.py`](scripts/generate_ai_journal.py). To regenerate it, run this from the device holding the conversation transcripts that we want to analyse:
+[`AI_WORKING_JOURNAL.md`](AI_WORKING_JOURNAL.md) was generated with [`scripts/generate_ai_journal.py`](scripts/generate_ai_journal.py). Run the command from this repository on the machine that holds the Codex transcripts. It writes the journal to the current directory.
 
 ```sh
-python3 scripts/generate_ai_journal.py all
+python3 scripts/generate_ai_journal.py all "$HOME/.codex" --project "/path/to/assessment"
 ```
 
-If the sessions ran from a different folder, add `--project /path/to/assessment`.
+- `--project` is the original project directory. The script includes sessions started there or in its subdirectories. Omit `--project` if the current directory is the project directory.
+- `directory` is the positional path after `all`. It points to the folder containing the Codex rollout JSONL files or their `sessions` and `archived_sessions` folders. Omit it to use `~/.codex`.
 
 ### Setup assumptions
 
 - Python 3.9+ and the `codex` CLI are on your PATH. The CLI is signed in with a Codex subscription that can access the selected model.
-- Codex stores the transcripts under `~/.codex`. The sessions ran from the project directory or one of its subdirectories.
